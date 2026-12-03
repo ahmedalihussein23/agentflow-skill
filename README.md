@@ -27,7 +27,7 @@ Python 3.10+; standard library only. To complete a task, use `complete <plan.jso
 | Target | Status |
 |---|---|
 | Agent Skills format | Metadata validated locally |
-| skills CLI | Public install awaits the complete release gate |
+| skills CLI | Public Skills CLI install tested for Codex file placement; runtime behavior inside a live agent was not tested. |
 | Codex / Claude Code / Cursor / Copilot / Gemini CLI | Portable skill instructions; runtime behavior not individually tested |
 | Python CLI | Unit tested; reads/writes only the specified plan file |
 
