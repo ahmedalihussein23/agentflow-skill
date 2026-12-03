@@ -1,0 +1,9 @@
+{
+  "name":"feature-workflow",
+  "tasks":[
+    {"id":"inspect","title":"Inspect existing route and tests","depends_on":[],"status":"todo"},
+    {"id":"implement","title":"Implement the bounded feature","depends_on":["inspect"],"status":"todo"},
+    {"id":"verify","title":"Run tests and inspect behavior","depends_on":["implement"],"status":"todo"},
+    {"id":"release","title":"Publish the change","depends_on":["verify"],"status":"todo","approval_required":true,"approved":false}
+  ]
+}

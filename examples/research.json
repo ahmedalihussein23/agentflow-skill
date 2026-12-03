@@ -1,0 +1,8 @@
+{
+  "name":"research-review",
+  "tasks":[
+    {"id":"question","title":"Define a testable research question","depends_on":[],"status":"todo"},
+    {"id":"sources","title":"Collect authorized public sources","depends_on":["question"],"status":"todo"},
+    {"id":"synthesis","title":"Compare evidence and limitations","depends_on":["sources"],"status":"todo"}
+  ]
+}

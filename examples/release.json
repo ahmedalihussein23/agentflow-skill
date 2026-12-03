@@ -1,0 +1,8 @@
+{
+  "name":"release-preflight",
+  "tasks":[
+    {"id":"tests","title":"Run project tests","depends_on":[],"status":"todo"},
+    {"id":"security","title":"Review secrets, dependencies, and permissions","depends_on":[],"status":"todo"},
+    {"id":"tag","title":"Create a public release","depends_on":["tests","security"],"status":"todo","approval_required":true}
+  ]
+}
